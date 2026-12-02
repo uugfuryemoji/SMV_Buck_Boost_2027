@@ -5,6 +5,129 @@
 	(uuid "b76344f7-badd-430c-a177-93603a82f2ae")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -3079,6 +3202,12 @@
 		(uuid "27055bb1-e129-4624-a9cd-aa73c0e1baac")
 	)
 	(junction
+		(at 111.76 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "270a9fab-718b-4964-b2ff-79b0201eae87")
+	)
+	(junction
 		(at 231.14 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3133,6 +3262,24 @@
 		(uuid "42f8d0d2-8454-4283-b748-e64fe550fe22")
 	)
 	(junction
+		(at 59.69 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4789cef5-6b8f-4567-bc1e-dfdbae104256")
+	)
+	(junction
+		(at 231.14 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4791fe29-fc2e-4b6f-82c2-717dc7603632")
+	)
+	(junction
+		(at 137.16 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b0d6155-64e2-43a4-8af7-3f37a2766d9d")
+	)
+	(junction
 		(at 128.27 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3155,6 +3302,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5255fdd2-1675-4724-b995-382ee27ee445")
+	)
+	(junction
+		(at 137.16 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "575232a6-be6b-472c-ba4f-33d481fbb2ad")
 	)
 	(junction
 		(at 167.64 113.03)
@@ -3452,7 +3605,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 62.23) (xy 115.57 62.23)
+			(xy 110.49 62.23) (xy 111.76 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3479,6 +3632,16 @@
 			(type default)
 		)
 		(uuid "0afc0ba5-6f17-4d3f-9296-73a1210c6870")
+	)
+	(wire
+		(pts
+			(xy 59.69 72.39) (xy 69.85 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b7bd48c-99e9-4317-99a7-cd00a9fa489d")
 	)
 	(wire
 		(pts
@@ -3509,6 +3672,16 @@
 			(type default)
 		)
 		(uuid "190114a6-0a56-489e-ae42-8f289c835fe5")
+	)
+	(wire
+		(pts
+			(xy 137.16 57.15) (xy 140.97 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19d6d26a-54dd-4a10-9807-8ed36b81c223")
 	)
 	(wire
 		(pts
@@ -3712,7 +3885,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 77.47) (xy 231.14 95.25)
+			(xy 231.14 77.47) (xy 231.14 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3759,6 +3932,16 @@
 			(type default)
 		)
 		(uuid "4291bd1f-d7d5-42de-9edf-0923152e1429")
+	)
+	(wire
+		(pts
+			(xy 231.14 90.17) (xy 233.68 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42eb8256-932e-4725-a801-e45effe11509")
 	)
 	(wire
 		(pts
@@ -4009,6 +4192,16 @@
 			(type default)
 		)
 		(uuid "68d82387-cc94-478a-a514-43e5fa9cdc81")
+	)
+	(wire
+		(pts
+			(xy 137.16 91.44) (xy 137.16 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "697bc2ea-b657-434a-93ff-ccfefd40812f")
 	)
 	(wire
 		(pts
@@ -4372,6 +4565,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 59.69) (xy 64.77 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e293dc8-8e87-4d03-90e2-6ae9dc18e10d")
+	)
+	(wire
+		(pts
 			(xy 157.48 113.03) (xy 162.56 113.03)
 		)
 		(stroke
@@ -4432,7 +4635,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 72.39) (xy 69.85 72.39)
+			(xy 54.61 72.39) (xy 59.69 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4542,6 +4745,16 @@
 	)
 	(wire
 		(pts
+			(xy 266.7 58.42) (xy 266.7 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad266461-4016-4f7b-b104-3dd2c1135dad")
+	)
+	(wire
+		(pts
 			(xy 53.34 115.57) (xy 53.34 119.38)
 		)
 		(stroke
@@ -4592,6 +4805,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 62.23) (xy 115.57 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b37b716f-1007-4f1c-b0b7-2e2894b96a5a")
+	)
+	(wire
+		(pts
 			(xy 157.48 97.79) (xy 162.56 97.79)
 		)
 		(stroke
@@ -4629,6 +4852,16 @@
 			(type default)
 		)
 		(uuid "bb612241-557b-4073-9f7c-983524516175")
+	)
+	(wire
+		(pts
+			(xy 137.16 57.15) (xy 137.16 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be84ca7a-ceb9-479a-8e96-9813d4ae7aae")
 	)
 	(wire
 		(pts
@@ -4762,7 +4995,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 58.42) (xy 137.16 60.96)
+			(xy 137.16 55.88) (xy 137.16 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4872,6 +5105,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 91.44) (xy 140.97 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3e8911a-b28e-437d-9e5e-a02968b6a727")
+	)
+	(wire
+		(pts
 			(xy 182.88 113.03) (xy 231.14 113.03)
 		)
 		(stroke
@@ -4879,6 +5122,16 @@
 			(type default)
 		)
 		(uuid "e77550b8-c647-46df-a539-4bf3ad8e79ea")
+	)
+	(wire
+		(pts
+			(xy 231.14 90.17) (xy 231.14 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7a2a3da-9115-4c53-bd3b-7f09ec668755")
 	)
 	(wire
 		(pts
@@ -4922,7 +5175,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 95.25) (xy 137.16 77.47)
+			(xy 137.16 95.25) (xy 137.16 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5361,6 +5614,85 @@
 		(uuid "cee92db4-99b3-4aa5-87d2-6646ea8d7b0c")
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 140.97 57.15 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "005d8bae-780e-455c-aa46-be8a7e1d56d7")
+		(property "Reference" "TP1"
+			(at 146.05 55.8799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 146.05 58.4199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 140.97 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 140.97 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d11fa706-02fc-42ee-a1b3-117d85544022")
+		)
+		(instances
+			(project "SMV_Buck_Boost_2027"
+				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 54.61 78.74 0)
 		(unit 1)
@@ -5757,6 +6089,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 111.76 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "074c9218-41c9-438d-88aa-4b64a036f01a")
+		(property "Reference" "TP7"
+			(at 109.728 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 108.458 65.024 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 111.76 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ac47ee3-9535-47e2-a529-fdae45ebb48b")
+		)
+		(instances
+			(project "SMV_Buck_Boost_2027"
+				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 119.38 135.89 0)
 		(unit 1)
@@ -5912,6 +6322,85 @@
 			(project "SMV_Buck_Boost_2027"
 				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 266.7 63.5 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a72b66f-20da-4f96-afd0-57c5075bf1d8")
+		(property "Reference" "TP4"
+			(at 269.24 65.5319 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 269.24 68.0719 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 261.62 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 266.7 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f49da916-d7b9-435e-928d-d8315824377f")
+		)
+		(instances
+			(project "SMV_Buck_Boost_2027"
+				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -7273,6 +7762,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 140.97 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "33a1d47b-26c0-48d4-9d64-d71c937370ce")
+		(property "Reference" "TP2"
+			(at 146.05 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 146.05 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 140.97 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 140.97 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3923f46-3748-4705-aa16-18d251140d64")
+		)
+		(instances
+			(project "SMV_Buck_Boost_2027"
+				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+48V")
 		(at 38.1 48.26 90)
 		(unit 1)
@@ -8050,10 +8618,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5338f5a9-06e3-4007-a5f8-c7a372648f42")
 		(property "Reference" "Q2"
-			(at 140.97 101.5999 0)
+			(at 131.572 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8064,7 +8631,7 @@
 			)
 		)
 		(property "Value" "BSC034N10LS5ATMA1"
-			(at 140.97 104.1399 0)
+			(at 125.222 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8215,7 +8782,7 @@
 	)
 	(symbol
 		(lib_id "power:+48V")
-		(at 137.16 58.42 0)
+		(at 137.16 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8225,7 +8792,7 @@
 		(dnp no)
 		(uuid "594919bc-3ac7-42ac-abd3-7b6b264c4a03")
 		(property "Reference" "#PWR019"
-			(at 137.16 62.23 0)
+			(at 137.16 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8236,7 +8803,7 @@
 			)
 		)
 		(property "Value" "+48V"
-			(at 137.16 55.118 0)
+			(at 137.16 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8246,7 +8813,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 58.42 0)
+			(at 137.16 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8257,7 +8824,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 58.42 0)
+			(at 137.16 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8268,7 +8835,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+48V\""
-			(at 137.16 58.42 0)
+			(at 137.16 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9967,6 +10534,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 64.77 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad7e97c8-95c8-43b5-b9c3-30e57732be28")
+		(property "Reference" "TP5"
+			(at 66.294 58.166 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 65.786 59.944 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 64.77 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85814ec7-2b29-4a88-a111-8aa390e1e163")
+		)
+		(instances
+			(project "SMV_Buck_Boost_2027"
+				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 67.31 80.01 0)
 		(unit 1)
@@ -10251,6 +10896,84 @@
 			(project "SMV_Buck_Boost_2027"
 				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
 					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 59.69 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c1580694-0a41-4722-9eb0-d3cb0786bc88")
+		(property "Reference" "TP6"
+			(at 61.214 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 59.944 70.612 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 64.77 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 59.69 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8aa44ef-e9e1-418a-9870-63791b79a16e")
+		)
+		(instances
+			(project "SMV_Buck_Boost_2027"
+				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -11743,6 +12466,84 @@
 			(project "SMV_Buck_Boost_2027"
 				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 233.68 90.17 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f6a9a030-777b-4868-b6d6-4b64d333c14d")
+		(property "Reference" "TP3"
+			(at 233.934 85.852 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 233.172 88.138 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 233.68 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6cc2a40-7d03-4386-a956-502aa317783d")
+		)
+		(instances
+			(project "SMV_Buck_Boost_2027"
+				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
