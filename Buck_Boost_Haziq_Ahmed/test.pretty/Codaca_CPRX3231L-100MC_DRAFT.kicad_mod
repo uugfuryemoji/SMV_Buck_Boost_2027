@@ -1,0 +1,151 @@
+(footprint "Codaca_CPRX3231L-100MC_DRAFT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "DRAFT. Codaca CPRX3231L-100MC, 10 uH, 2 flat terminals, 20.0 mm pitch. Built from datasheet text. Verify slot size and orientation against the Typical Land pattern drawing on page 1 before ordering boards.")
+	(tags "inductor through hole high current vertical")
+	(property "Reference" "REF**"
+		(at 0 -19 0)
+		(layer "F.SilkS")
+		(uuid "66426e59-2376-400f-91ed-93a38cfa6216")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CPRX3231L-100MC"
+		(at 0 19 0)
+		(layer "F.Fab")
+		(uuid "44d6148c-b2f9-4edf-a7a4-18cdbef0553a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "22d7f6ff-2b85-4636-b9cf-5d2132bd1796")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f29fa49-ac13-4f35-8140-ed1311d1ebc8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -16 -16)
+		(end 16 -16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aebf9a1d-0b7c-4b81-b053-77b431394875")
+	)
+	(fp_line
+		(start -16 16)
+		(end -16 -16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d4ec778f-f2b1-4f80-baeb-4f769c96ed2c")
+	)
+	(fp_line
+		(start 16 -16)
+		(end 16 16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d295532d-5696-4f19-9c1a-1694dfbcc96f")
+	)
+	(fp_line
+		(start 16 16)
+		(end -16 16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "015c0862-dbdd-4e77-b1d2-734325381512")
+	)
+	(fp_line
+		(start -17.5 -17.5)
+		(end 17.5 -17.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8ab25e83-6921-4389-b7b3-ae8db1445c33")
+	)
+	(fp_line
+		(start -17.5 17.5)
+		(end -17.5 -17.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9965d1d2-56c2-4571-bd5c-bc7bc2532188")
+	)
+	(fp_line
+		(start 17.5 -17.5)
+		(end 17.5 17.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4c334428-4d0c-4be7-b6b8-836e9d776ada")
+	)
+	(fp_line
+		(start 17.5 17.5)
+		(end -17.5 17.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9dcda7a5-b621-49bb-82a5-da73d0521553")
+	)
+	(pad "1" thru_hole oval
+		(at -10 0)
+		(size 5 9)
+		(drill oval 3 7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f833fe9d-56aa-433f-a32f-712efd65bbb6")
+	)
+	(pad "2" thru_hole oval
+		(at 10 0)
+		(size 5 9)
+		(drill oval 3 7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6c684537-a845-452d-aa14-6509cf960aa6")
+	)
+	(embedded_fonts no)
+)
