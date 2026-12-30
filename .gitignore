@@ -1,0 +1,10 @@
+# KiCad automatic backups and autosaves
+*-backups/
+_autosave-*
+
+# KiCad lock files and local project settings
+*.lck
+*.kicad_prl
+
+# Footprint cache
+fp-info-cache
