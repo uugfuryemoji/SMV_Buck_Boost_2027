@@ -460,184 +460,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:L"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at -1.27 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "L"
-				(at 1.905 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Inductor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "inductor choke coil reactor magnetic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "L_0_1"
-				(arc
-					(start 0 2.54)
-					(mid 0.6323 1.905)
-					(end 0 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 1.27)
-					(mid 0.6323 0.635)
-					(end 0 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 0.6323 -0.635)
-					(end 0 -1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -1.27)
-					(mid 0.6323 -1.905)
-					(end 0 -2.54)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "L_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1526,6 +1348,374 @@
 						)
 					)
 					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SMV_Custom:CAP_150p_C0805C151J5GACAUTO"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "150pF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "SMV_Passives:CAPC220145_88N_KEM"
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://search.kemet.com/download/specsheet/C0805C151J5GACAUTO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "C0805C151J5GACAUTO - KEMET 0805 C0G, 150pF 5% 50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "C0805C151J5GACAUTO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CAPC220145_88N_KEM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CAP_150p_C0805C151J5GACAUTO_0_1"
+				(polyline
+					(pts
+						(xy -1.3335 0.2642) (xy 1.3335 0.2642)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.3335 -0.2438) (xy 1.3335 -0.2438)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.016) (xy 0 0.2642)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.2438) (xy 0 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CAP_150p_C0805C151J5GACAUTO_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SMV_Custom:IND_4u5_CPEX2626S-4R5MC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "4.5uH"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "SMV_Passives:CODACA_CPEX2626S-4R5MC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.codaca.com/Private/pdf/CPEX2626S.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "CODACA CPEX2626S-4R5MC power inductor, 4.5uH, 56A Irms, 100A Isat"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CODACA_CPEX2626S-4R5MC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "IND_4u5_CPEX2626S-4R5MC_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "IND_4u5_CPEX2626S-4R5MC_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2543,6 +2733,605 @@
 						)
 					)
 					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SMV_Custom:RES_1.8m_CSS2H-2512K-1L80FE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1.8m"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "SMV_Passives:Bourns_CSS2H-2512"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.bourns.com/data/global/pdfs/CSS2H-2512.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "CSS2H-2512K-1L80FE - Bourns 2512 metal element shunt, 1.8mOhm 1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CSS2H-2512K-1L80FE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Bourns_CSS2H-2512"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RES_1.8m_CSS2H-2512K-1L80FE_0_1"
+				(polyline
+					(pts
+						(xy -0.8255 1.27) (xy 0.8255 0.4233)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.8255 -0.4233) (xy 0.8255 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.8255 -2.1167) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.8255 2.1167)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.8255 2.1167) (xy -0.8255 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.8255 0.4233) (xy -0.8255 -0.4233)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.8255 -1.27) (xy -0.8255 -2.1167)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RES_1.8m_CSS2H-2512K-1L80FE_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SMV_Custom:RES_10_CRCW080510R0FKEA"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "SMV_Passives:RESC2012X50N"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "CRCW080510R0FKEA - Vishay Dale CRCW0805, 10 Ohm 1%, 0.125W"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CRCW080510R0FKEA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "RESC2012X50N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RES_10_CRCW080510R0FKEA_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RES_10_CRCW080510R0FKEA_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SMV_Custom:RES_2m_CSS2H-2512K-2L00F"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2m"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "SMV_Passives:Bourns_CSS2H-2512"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.bourns.com/data/global/pdfs/CSS2H-2512.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "CSS2H-2512K-2L00F - Bourns 2512 metal element shunt, 2mOhm 1%, 5W"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CSS2H-2512K-2L00F"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Bourns_CSS2H-2512"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RES_2m_CSS2H-2512K-2L00F_0_1"
+				(polyline
+					(pts
+						(xy -0.8255 1.27) (xy 0.8255 0.4233)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.8255 -0.4233) (xy 0.8255 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.8255 -2.1167) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.8255 2.1167)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.8255 2.1167) (xy -0.8255 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.8255 0.4233) (xy -0.8255 -0.4233)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.8255 -1.27) (xy -0.8255 -2.1167)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RES_2m_CSS2H-2512K-2L00F_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3670,7 +4459,7 @@
 		)
 		(uuid "efe57332-7940-4924-819a-322988037177")
 	)
-	(text_box "OUTPUT VOLTAGE FEEDBACK\n\nV_{REF} = 1.00 V\nR13 = 71.5 kΩ     R14 = 1.32 kΩ\n\nV_{OUT} = V_{REF} × (1 + R13/R14)\nV_{OUT} = 1.00 V × (1 + 71.5/1.32)\nV_{OUT} = 55.17 V\n\n5 V option\nR14 = 17.8 kΩ   →   V_{OUT} = 5.017 V\n\nTI LM51770, Eq. 19, p. 45"
+	(text_box "OUTPUT VOLTAGE FEEDBACK\n\nV_{REF} = 1.00 V\nR13 = 71.5 kΩ     R14 = 1.32 kΩ\n\nV_{OUT} = V_{REF} × (1 + R13/R14)\nV_{OUT} = 1.00 V × (1 + 71.5/1.32)\nV_{OUT} = 55.17 V\n\n12 V   R14 = 6.49 kΩ  →  12.02 V\n  5 V   R14 = 17.8 kΩ  →  5.017 V\n\nTI LM51770, Eq. 19, p. 45"
 		(exclude_from_sim no)
 		(at 210.82 45.72 0)
 		(size 53.34 31.75)
@@ -3691,9 +4480,9 @@
 		)
 		(uuid "5cf2c39d-cd03-41bb-b571-c07ba85cd3a7")
 	)
-	(text_box "UNDERVOLTAGE LOCKOUT\n\nR1 = 66.5 kΩ     R2 = 2.05 kΩ\nI_{HYST} = 5 µA\n\nV_{ON} = 1.25 V × (1 + R1/R2) + R1 × I_{HYST}\nV_{OFF} = 1.20 V × (1 + R1/R2)\n\nStartup = 42.13 V\nShutdown = 40.13 V\nHysteresis = 2.00 V\n\nTI LM51770, Eq. 1, p. 27, thresholds p. 10"
+	(text_box "UNDERVOLTAGE LOCKOUT\n\nR1 = 66.5 kΩ     R2 = 2.29 kΩ\nI_{HYST} = 5 µA\n\nV_{ON} = 1.25 V × (1 + R1/R2) + R1 × I_{HYST}\nV_{OFF} = 1.20 V × (1 + R1/R2)\n\nStartup = 37.88 V\nShutdown = 36.05 V\nHysteresis = 1.83 V\n\nTI LM51770, Eq. 1, p. 27, thresholds p. 10"
 		(exclude_from_sim no)
-		(at 45.72 93.98 0)
+		(at 31.75 114.3 0)
 		(size 53.34 31.75)
 		(margins 2.54 2.54 2.54 2.54)
 		(stroke
@@ -3733,6 +4522,27 @@
 		)
 		(uuid "767c964d-949b-4632-85e3-17d3ed8b62e8")
 	)
+	(text_box "SLOPE COMPENSATION   |   R16\n\nL1 = 4.5 µH     R_{CS} = R6 || R7 || R8\nR_{CS} = 2 mΩ || 2 mΩ || 1.8 mΩ = 0.6429 mΩ\n\nR_{SLOPE} = (L1 / R_{CS}) × 50 × 10^{6} V/(A·s)\nR_{SLOPE} = 350 kΩ  →  R16 = 348 kΩ\n\nCondition:\nR_{CS} / L1 = 142.86 Hz\n100 Hz < 142.86 Hz < 636.67 Hz\nAt 60 V max and 382 kHz\n\nTI LM51770, Eqs. 12–14, pp. 32–33"
+		(exclude_from_sim no)
+		(at 57.15 182.88 0)
+		(size 60.96 33.7035)
+		(margins 2.54 2.54 2.54 2.54)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 248 202 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d017a3df-3cab-47dd-a120-f193b63ca517")
+	)
 	(junction
 		(at 264.16 151.13)
 		(diameter 0)
@@ -3750,18 +4560,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "08635507-eefb-4469-bf11-4e6fbce8f1b1")
-	)
-	(junction
-		(at 238.76 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "087c3d9e-8d05-48b3-b824-1f7de721f90c")
-	)
-	(junction
-		(at 228.6 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "092bf540-34d1-4e38-a56c-08cacd8f07f1")
 	)
 	(junction
 		(at 213.36 133.35)
@@ -3782,34 +4580,34 @@
 		(uuid "29f29801-4a17-4fcb-822f-5c6801fa83bf")
 	)
 	(junction
-		(at 130.81 110.49)
+		(at 99.06 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d62fac7-bf93-4516-9666-07312d4d2fbc")
 	)
 	(junction
-		(at 243.84 135.89)
+		(at 327.66 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2ec7fbcb-7a26-49ae-bfcd-8561c8a35a74")
+		(uuid "305ef47e-33e1-4184-85d8-121dbd55e453")
 	)
 	(junction
-		(at 228.6 135.89)
+		(at 342.9 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2f43ab27-806e-4ea5-9a46-22349d71801e")
-	)
-	(junction
-		(at 223.52 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3082c412-1682-4353-bb7e-e1dbbec71324")
+		(uuid "373e14e7-372b-4fb1-a615-03aa5ffe7815")
 	)
 	(junction
 		(at 195.58 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "390c6f1f-87e9-4dd4-9a4f-3bcaaf57e532")
+	)
+	(junction
+		(at 327.66 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a94e5a7-6ce8-4cca-8c53-550406089d6d")
 	)
 	(junction
 		(at 313.69 151.13)
@@ -3828,6 +4626,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42f8d0d2-8454-4283-b748-e64fe550fe22")
+	)
+	(junction
+		(at 134.62 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47401310-fedd-4d40-b578-f49b47ff12ef")
 	)
 	(junction
 		(at 204.47 100.33)
@@ -3866,7 +4670,7 @@
 		(uuid "5a3fdf91-3215-41ae-8e05-41cf1dae922e")
 	)
 	(junction
-		(at 326.39 120.65)
+		(at 347.98 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "650051b3-20e2-40c0-a7c9-fa856c838ca5")
@@ -3882,6 +4686,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6bd162d6-709a-4596-bbdc-2c2014c5eef3")
+	)
+	(junction
+		(at 337.82 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "708ec05d-4706-4601-8585-c89ff3f735df")
 	)
 	(junction
 		(at 317.5 96.52)
@@ -3908,16 +4718,22 @@
 		(uuid "86406f9f-34e2-4d98-b227-6278d862d132")
 	)
 	(junction
-		(at 233.68 135.89)
+		(at 135.89 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "88fa3174-e8d7-47a3-a102-7ccd14645fdd")
+		(uuid "89f737d6-12c9-4977-8536-d69c38b63c82")
 	)
 	(junction
-		(at 326.39 128.27)
+		(at 347.98 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94c611ae-545a-409c-aea1-1add4b562e84")
+	)
+	(junction
+		(at 342.9 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95d156cf-3259-4fcc-b299-a1701104493d")
 	)
 	(junction
 		(at 198.12 95.25)
@@ -3932,10 +4748,10 @@
 		(uuid "9fdf51cf-4a01-4941-ac46-de4754b1f6c4")
 	)
 	(junction
-		(at 233.68 151.13)
+		(at 337.82 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ac3c1583-9744-4ac1-b30c-ba08af37354f")
+		(uuid "a610672a-7dcb-4eb5-a23f-4608518a674d")
 	)
 	(junction
 		(at 29.21 26.67)
@@ -3950,7 +4766,7 @@
 		(uuid "b0c3d452-3d39-4471-92ec-e82e76426686")
 	)
 	(junction
-		(at 331.47 120.65)
+		(at 353.06 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba321c1a-0536-4069-b539-2647b66c69b9")
@@ -3966,6 +4782,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bed50403-5120-49ab-8414-336070ad3242")
+	)
+	(junction
+		(at 332.74 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bfba8b27-0405-4523-bafa-6fb9ef3d6115")
 	)
 	(junction
 		(at 259.08 135.89)
@@ -3986,12 +4808,6 @@
 		(uuid "c793e1b4-65dd-4d5f-b426-1e07bde98f5b")
 	)
 	(junction
-		(at 238.76 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c8bb1350-35cd-4b4a-bbbc-c842778847ba")
-	)
-	(junction
 		(at 248.92 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4010,7 +4826,7 @@
 		(uuid "d30a6acc-2d93-4b18-a29a-f1a56bc986cb")
 	)
 	(junction
-		(at 331.47 128.27)
+		(at 353.06 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3c8016f-4014-4b21-aad6-a27a2a0b960b")
@@ -4032,6 +4848,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e579d6fb-8596-4f67-b1df-4467a7bc83e7")
+	)
+	(junction
+		(at 332.74 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5bb9218-1063-4182-a324-fa75b972c234")
 	)
 	(junction
 		(at 283.21 133.35)
@@ -4115,16 +4937,6 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 144.78) (xy 223.52 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "025c65df-a3b6-4932-8923-2ebba0cda380")
-	)
-	(wire
-		(pts
 			(xy 213.36 133.35) (xy 270.51 133.35)
 		)
 		(stroke
@@ -4142,6 +4954,16 @@
 			(type default)
 		)
 		(uuid "03c3d385-7f12-4b57-a65a-051f34a633bc")
+	)
+	(wire
+		(pts
+			(xy 332.74 120.65) (xy 337.82 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03cbc520-0130-4c7a-8efc-9f312ffca65c")
 	)
 	(wire
 		(pts
@@ -4182,6 +5004,16 @@
 			(type default)
 		)
 		(uuid "0afc0ba5-6f17-4d3f-9296-73a1210c6870")
+	)
+	(wire
+		(pts
+			(xy 342.9 120.65) (xy 347.98 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c23c20b-02ea-4380-b6fc-1a449a5f2aa9")
 	)
 	(wire
 		(pts
@@ -4245,16 +5077,6 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 151.13) (xy 223.52 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1aadd909-8f5e-41e4-acb5-8da420a385ec")
-	)
-	(wire
-		(pts
 			(xy 314.96 151.13) (xy 313.69 151.13)
 		)
 		(stroke
@@ -4265,7 +5087,7 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 128.27) (xy 331.47 128.27)
+			(xy 347.98 128.27) (xy 353.06 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4275,13 +5097,13 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 151.13) (xy 228.6 151.13)
+			(xy 332.74 128.27) (xy 337.82 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1f6838cf-9461-4693-83b1-eb64daba0361")
+		(uuid "1ebcbba1-1603-4091-aafb-16d58c31dcf5")
 	)
 	(wire
 		(pts
@@ -4335,7 +5157,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 110.49) (xy 121.92 110.49)
+			(xy 74.93 110.49) (xy 83.82 110.49)
 		)
 		(stroke
 			(width 0)
@@ -4455,23 +5277,23 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 135.89) (xy 238.76 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e9cd665-9687-4c3f-aa86-cd9079c701cc")
-	)
-	(wire
-		(pts
-			(xy 130.81 110.49) (xy 130.81 113.03)
+			(xy 99.06 110.49) (xy 99.06 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3efafb5e-da16-488d-8429-d3e503833b2c")
+	)
+	(wire
+		(pts
+			(xy 327.66 128.27) (xy 332.74 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f93edc1-1c98-452d-9e76-3ef65fec0370")
 	)
 	(wire
 		(pts
@@ -4582,6 +5404,16 @@
 			(type default)
 		)
 		(uuid "4dfb4e08-1eed-4d5f-bcb6-61631dd3a50e")
+	)
+	(wire
+		(pts
+			(xy 134.62 118.11) (xy 146.05 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e3bad5b-2992-47ef-bce5-e9d270d1b300")
 	)
 	(wire
 		(pts
@@ -4705,26 +5537,6 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 135.89) (xy 233.68 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "606dab7d-aa62-4a8a-a20a-32b429f39b9c")
-	)
-	(wire
-		(pts
-			(xy 130.81 120.65) (xy 130.81 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6166bbd7-fcf8-4869-a66c-a7488828774f")
-	)
-	(wire
-		(pts
 			(xy 307.34 146.05) (xy 307.34 151.13)
 		)
 		(stroke
@@ -4765,13 +5577,13 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 135.89) (xy 228.6 137.16)
+			(xy 134.62 127) (xy 134.62 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6648edd2-41fa-4d99-b9b2-fdec4a232ea4")
+		(uuid "65e182c2-edcf-45aa-ad14-57494c0ae8b2")
 	)
 	(wire
 		(pts
@@ -4792,6 +5604,16 @@
 			(type default)
 		)
 		(uuid "697bc2ea-b657-434a-93ff-ccfefd40812f")
+	)
+	(wire
+		(pts
+			(xy 342.9 128.27) (xy 347.98 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a926500-7ed2-452c-afc9-69da8b3e8cfc")
 	)
 	(wire
 		(pts
@@ -4825,23 +5647,13 @@
 	)
 	(wire
 		(pts
-			(xy 331.47 128.27) (xy 336.55 128.27)
+			(xy 353.06 128.27) (xy 358.14 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6f224c50-881f-4417-93b6-37d4f1407766")
-	)
-	(wire
-		(pts
-			(xy 228.6 151.13) (xy 233.68 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6fc939d7-16d1-42e3-8c6f-d3f3ab7723d9")
 	)
 	(wire
 		(pts
@@ -4875,6 +5687,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 118.11) (xy 134.62 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73d5c6d8-7777-431b-bbe9-c55d29466240")
+	)
+	(wire
+		(pts
 			(xy 191.77 76.2) (xy 191.77 77.47)
 		)
 		(stroke
@@ -4885,7 +5707,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 110.49) (xy 130.81 110.49)
+			(xy 91.44 110.49) (xy 135.89 110.49)
 		)
 		(stroke
 			(width 0)
@@ -4955,16 +5777,6 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 135.89) (xy 228.6 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7de5df89-c671-40af-ac81-268eb16d6973")
-	)
-	(wire
-		(pts
 			(xy 283.21 255.27) (xy 283.21 259.08)
 		)
 		(stroke
@@ -4972,16 +5784,6 @@
 			(type default)
 		)
 		(uuid "7f5fd125-b38b-4b52-890d-a6e4439a02d0")
-	)
-	(wire
-		(pts
-			(xy 143.51 118.11) (xy 146.05 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "808a0db2-de01-4553-a2cd-9f1c39895f77")
 	)
 	(wire
 		(pts
@@ -5075,7 +5877,27 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 120.65) (xy 331.47 120.65)
+			(xy 337.82 128.27) (xy 342.9 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b1ce532-86f4-48e8-971d-7e98b234716f")
+	)
+	(wire
+		(pts
+			(xy 337.82 120.65) (xy 342.9 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b4ce256-5d9e-44c9-aa23-3a1129552bc2")
+	)
+	(wire
+		(pts
+			(xy 347.98 120.65) (xy 353.06 120.65)
 		)
 		(stroke
 			(width 0)
@@ -5102,6 +5924,16 @@
 			(type default)
 		)
 		(uuid "9018c8da-be72-4151-8123-624f55d75cc8")
+	)
+	(wire
+		(pts
+			(xy 99.06 119.38) (xy 99.06 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "904f97df-e959-43e2-bcae-eba9974a842c")
 	)
 	(wire
 		(pts
@@ -5215,7 +6047,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 151.13) (xy 238.76 151.13)
+			(xy 213.36 151.13) (xy 243.84 151.13)
 		)
 		(stroke
 			(width 0)
@@ -5225,7 +6057,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 128.27) (xy 326.39 128.27)
+			(xy 321.31 128.27) (xy 327.66 128.27)
 		)
 		(stroke
 			(width 0)
@@ -5255,16 +6087,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 135.89) (xy 243.84 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a35b0035-b530-4996-bd75-1e4169038fe5")
-	)
-	(wire
-		(pts
 			(xy 248.92 144.78) (xy 248.92 151.13)
 		)
 		(stroke
@@ -5275,16 +6097,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 110.49) (xy 146.05 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a49c2ff7-981a-4688-902c-78cd8e2a132e")
-	)
-	(wire
-		(pts
 			(xy 207.01 133.35) (xy 213.36 133.35)
 		)
 		(stroke
@@ -5292,16 +6104,6 @@
 			(type default)
 		)
 		(uuid "a5a4b799-5f87-4b63-a850-e939bf18bc6c")
-	)
-	(wire
-		(pts
-			(xy 228.6 144.78) (xy 228.6 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a64da96e-bd39-4457-bc66-576e8f2e87c6")
 	)
 	(wire
 		(pts
@@ -5335,16 +6137,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 135.89) (xy 233.68 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a916b19d-361f-455f-acc6-8ab1220937d0")
-	)
-	(wire
-		(pts
 			(xy 134.62 151.13) (xy 146.05 151.13)
 		)
 		(stroke
@@ -5352,6 +6144,16 @@
 			(type default)
 		)
 		(uuid "aaf68a97-5d09-4ed7-a616-e13bb449b64c")
+	)
+	(wire
+		(pts
+			(xy 135.89 109.22) (xy 135.89 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab1e2ea3-c2ce-4e8a-b3cd-1c30416c8ba9")
 	)
 	(wire
 		(pts
@@ -5422,16 +6224,6 @@
 			(type default)
 		)
 		(uuid "b2a2c22b-9ce1-4d23-95b8-306d9666fb51")
-	)
-	(wire
-		(pts
-			(xy 233.68 135.89) (xy 238.76 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4f8aa8c-47a4-4910-9444-cd67a3539a47")
 	)
 	(wire
 		(pts
@@ -5605,7 +6397,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 120.65) (xy 326.39 120.65)
+			(xy 321.31 120.65) (xy 327.66 120.65)
 		)
 		(stroke
 			(width 0)
@@ -5625,6 +6417,16 @@
 	)
 	(wire
 		(pts
+			(xy 327.66 120.65) (xy 332.74 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db91d1f2-6c78-4937-aaf2-2e82caf67a0d")
+	)
+	(wire
+		(pts
 			(xy 191.77 85.09) (xy 191.77 100.33)
 		)
 		(stroke
@@ -5632,16 +6434,6 @@
 			(type default)
 		)
 		(uuid "de653415-bb49-4ac1-bd9b-2f66f221292d")
-	)
-	(wire
-		(pts
-			(xy 144.78 123.19) (xy 146.05 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e01732a9-49d1-4bae-8a61-38e13be2527e")
 	)
 	(wire
 		(pts
@@ -5655,7 +6447,7 @@
 	)
 	(wire
 		(pts
-			(xy 331.47 120.65) (xy 336.55 120.65)
+			(xy 353.06 120.65) (xy 358.14 120.65)
 		)
 		(stroke
 			(width 0)
@@ -5672,16 +6464,6 @@
 			(type default)
 		)
 		(uuid "e1be1dc4-172f-48a2-9563-6c1215b78e53")
-	)
-	(wire
-		(pts
-			(xy 238.76 151.13) (xy 243.84 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e229ecd8-348d-4c1d-9544-7f6ae401cf88")
 	)
 	(wire
 		(pts
@@ -5705,6 +6487,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 118.11) (xy 124.46 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6c29cf4-310c-431e-bfd0-0a1547b61927")
+	)
+	(wire
+		(pts
 			(xy 259.08 151.13) (xy 307.34 151.13)
 		)
 		(stroke
@@ -5722,16 +6514,6 @@
 			(type default)
 		)
 		(uuid "e7a59337-a77b-4476-bfbc-296b183381ad")
-	)
-	(wire
-		(pts
-			(xy 223.52 137.16) (xy 223.52 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9a6aa22-99b1-4ddc-a9a0-ff23da8e6f21")
 	)
 	(wire
 		(pts
@@ -5772,6 +6554,16 @@
 			(type default)
 		)
 		(uuid "ee620489-af27-4c71-81d6-66e412a23da2")
+	)
+	(wire
+		(pts
+			(xy 135.89 110.49) (xy 146.05 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef250472-1b46-44e7-88a3-b49e2e5a09f4")
 	)
 	(wire
 		(pts
@@ -5905,26 +6697,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 144.78) (xy 238.76 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7a26bee-3eb4-4540-b819-44749ce62183")
-	)
-	(wire
-		(pts
-			(xy 233.68 144.78) (xy 233.68 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8c01d12-c085-48a6-b8b6-1217f29571e8")
-	)
-	(wire
-		(pts
 			(xy 254 135.89) (xy 254 137.16)
 		)
 		(stroke
@@ -6014,12 +6786,12 @@
 		(uuid "08dd6c4c-5899-4a01-9031-8947a458f7e6")
 	)
 	(label "EN_UVLO"
-		(at 135.89 110.49 0)
+		(at 135.89 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "1073f2da-c1a0-402a-a4b1-b612a9a1036b")
 	)
@@ -6254,7 +7026,7 @@
 		(uuid "bd40eacf-4746-4c80-b59b-43db1440bd4a")
 	)
 	(label "VCC_5V"
-		(at 144.78 123.19 180)
+		(at 146.05 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6302,6 +7074,16 @@
 			(justify left bottom)
 		)
 		(uuid "cee92db4-99b3-4aa5-87d2-6646ea8d7b0c")
+	)
+	(label "VCC_5V"
+		(at 116.84 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cfa8e9dd-9697-43ed-912c-803af24c7c31")
 	)
 	(label "SW1"
 		(at 217.17 129.54 0)
@@ -6416,7 +7198,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 130.81 116.84 0)
+		(at 99.06 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6426,7 +7208,7 @@
 		(dnp no)
 		(uuid "02ce8b62-aa3b-4197-83e7-80c97f7ceb00")
 		(property "Reference" "R2"
-			(at 134.874 115.57 0)
+			(at 103.124 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6436,8 +7218,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.05k"
-			(at 133.604 118.11 0)
+		(property "Value" "2.29k"
+			(at 101.854 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6448,7 +7230,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.032 116.84 90)
+			(at 97.282 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6459,7 +7241,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 116.84 0)
+			(at 99.06 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6470,7 +7252,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 130.81 116.84 0)
+			(at 99.06 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6576,7 +7358,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 130.81 123.19 0)
+		(at 99.06 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6584,10 +7366,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0428d042-6c61-466f-8745-ed2127252614")
 		(property "Reference" "#PWR04"
-			(at 130.81 129.54 0)
+			(at 99.06 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6598,7 +7379,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 130.81 128.27 0)
+			(at 99.06 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6608,7 +7389,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 123.19 0)
+			(at 99.06 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6619,7 +7400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 123.19 0)
+			(at 99.06 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6630,7 +7411,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 130.81 123.19 0)
+			(at 99.06 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6968,7 +7749,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "SMV_Custom:RES_10_CRCW080510R0FKEA")
 		(at 266.7 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -7001,7 +7782,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SMV_Passives:RESC2012X50N"
 			(at 264.922 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -7012,7 +7793,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 266.7 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7023,7 +7804,18 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "CRCW080510R0FKEA - Vishay Dale CRCW0805, 10 Ohm 1%, 0.125W"
+			(at 266.7 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW080510R0FKEA"
 			(at 266.7 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7284,7 +8076,7 @@
 	)
 	(symbol
 		(lib_id "SMV_Custom:KCM55WR72A226MH01L")
-		(at 326.39 125.73 90)
+		(at 347.98 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7294,7 +8086,7 @@
 		(dnp no)
 		(uuid "10e6eda8-82f4-4285-ac65-37b8cfb5052f")
 		(property "Reference" "C30"
-			(at 327.152 129.286 90)
+			(at 348.742 129.286 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7305,7 +8097,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 327.66 131.064 90)
+			(at 349.25 131.064 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7316,7 +8108,7 @@
 			)
 		)
 		(property "Footprint" "SMV_Passives:CAPC6153X670N"
-			(at 326.39 125.73 0)
+			(at 347.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7328,7 +8120,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 326.39 125.73 0)
+			(at 347.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7340,7 +8132,7 @@
 			)
 		)
 		(property "Description" "SMD Capacitor X7R(EIA) with Capacitance: 22uF Tol. 20%. Rated Voltage: 100Vdc"
-			(at 326.39 125.73 0)
+			(at 347.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7352,7 +8144,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 326.39 125.73 0)
+			(at 347.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7364,7 +8156,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 326.39 125.73 0)
+			(at 347.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7376,7 +8168,7 @@
 			)
 		)
 		(property "MPN" "KCM55WR72A226MH01L"
-			(at 326.39 125.73 0)
+			(at 347.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7388,7 +8180,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/KCM55WR72A226MH01L/Murata/view-part/"
-			(at 326.39 125.73 0)
+			(at 347.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7707,7 +8499,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "SMV_Custom:RES_1.8m_CSS2H-2512K-1L80FE")
 		(at 276.86 137.16 90)
 		(unit 1)
 		(body_style 1)
@@ -7718,7 +8510,7 @@
 		(dnp no)
 		(uuid "16bf4e30-380e-4c40-9ebd-d6bcc87ec592")
 		(property "Reference" "R8"
-			(at 276.352 139.446 90)
+			(at 276.86 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7727,8 +8519,8 @@
 				)
 			)
 		)
-		(property "Value" "3m"
-			(at 276.606 141.732 90)
+		(property "Value" "1.8m"
+			(at 277.368 137.668 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7737,7 +8529,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+		(property "Footprint" "SMV_Passives:Bourns_CSS2H-2512"
 			(at 276.86 138.938 90)
 			(hide yes)
 			(show_name no)
@@ -7748,7 +8540,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9077/HoLRSC2512.pdf"
+		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/CSS2H-2512.pdf"
 			(at 276.86 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7759,7 +8551,18 @@
 				)
 			)
 		)
-		(property "Description" "HoLRSC2512-3W-3mR-1%-K"
+		(property "Description" "CSS2H-2512K-1L80FE - Bourns 2512 metal element shunt, 1.8mOhm 1%"
+			(at 276.86 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CSS2H-2512K-1L80FE"
 			(at 276.86 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7865,7 +8668,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "SMV_Custom:RES_2m_CSS2H-2512K-2L00F")
 		(at 276.86 129.54 90)
 		(unit 1)
 		(body_style 1)
@@ -7885,7 +8688,7 @@
 				)
 			)
 		)
-		(property "Value" "2.5m"
+		(property "Value" "2m"
 			(at 276.86 127.508 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7895,7 +8698,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+		(property "Footprint" "SMV_Passives:Bourns_CSS2H-2512"
 			(at 276.86 131.318 90)
 			(hide yes)
 			(show_name no)
@@ -7906,7 +8709,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9077/HoLRSC2512.pdf"
+		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/CSS2H-2512.pdf"
 			(at 276.86 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7917,7 +8720,18 @@
 				)
 			)
 		)
-		(property "Description" "HoLRSC2512-3W-2.5mR-1%-K"
+		(property "Description" "CSS2H-2512K-2L00F - Bourns 2512 metal element shunt, 2mOhm 1%, 5W"
+			(at 276.86 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CSS2H-2512K-2L00F"
 			(at 276.86 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8138,7 +8952,7 @@
 	)
 	(symbol
 		(lib_id "power:+48V")
-		(at 116.84 110.49 90)
+		(at 74.93 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8149,7 +8963,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d03e967-9923-4da6-8f94-9fc91fb4323f")
 		(property "Reference" "#PWR022"
-			(at 120.65 110.49 0)
+			(at 78.74 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8160,7 +8974,7 @@
 			)
 		)
 		(property "Value" "+48V"
-			(at 113.03 110.4899 90)
+			(at 71.12 110.4899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8171,7 +8985,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 116.84 110.49 0)
+			(at 74.93 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8182,7 +8996,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 110.49 0)
+			(at 74.93 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8193,7 +9007,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+48V\""
-			(at 116.84 110.49 0)
+			(at 74.93 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8236,7 +9050,7 @@
 				)
 			)
 		)
-		(property "Value" "412k"
+		(property "Value" "348k"
 			(at 129.286 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8295,8 +9109,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 134.62 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "246ce5be-7b58-4682-86fa-f215f1f0f6d8")
+		(property "Reference" "#PWR06"
+			(at 134.62 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 134.874 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 134.62 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bdc1db7-5eba-41a4-9c57-4cff5f07538d")
+		)
+		(instances
+			(project "SMV_Buck_Boost_2027"
+				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SMV_Custom:KCM55WR72A226MH01L")
-		(at 228.6 142.24 90)
+		(at 332.74 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8306,7 +9197,7 @@
 		(dnp no)
 		(uuid "29c0abff-3559-4c2e-997f-98675f0d03ed")
 		(property "Reference" "C28"
-			(at 229.362 143.002 90)
+			(at 333.248 129.286 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8317,7 +9208,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 229.108 145.034 90)
+			(at 333.756 131.318 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8328,7 +9219,7 @@
 			)
 		)
 		(property "Footprint" "SMV_Passives:CAPC6153X670N"
-			(at 228.6 142.24 0)
+			(at 332.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8340,7 +9231,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 228.6 142.24 0)
+			(at 332.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8352,7 +9243,7 @@
 			)
 		)
 		(property "Description" "SMD Capacitor X7R(EIA) with Capacitance: 22uF Tol. 20%. Rated Voltage: 100Vdc"
-			(at 228.6 142.24 0)
+			(at 332.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8364,7 +9255,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 228.6 142.24 0)
+			(at 332.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8376,7 +9267,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 228.6 142.24 0)
+			(at 332.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8388,7 +9279,7 @@
 			)
 		)
 		(property "MPN" "KCM55WR72A226MH01L"
-			(at 228.6 142.24 0)
+			(at 332.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8400,7 +9291,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/KCM55WR72A226MH01L/Murata/view-part/"
-			(at 228.6 142.24 0)
+			(at 332.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8506,7 +9397,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "SMV_Custom:RES_2m_CSS2H-2512K-2L00F")
 		(at 276.86 133.35 270)
 		(unit 1)
 		(body_style 1)
@@ -8517,7 +9408,7 @@
 		(dnp no)
 		(uuid "2fbe43c0-312e-40b4-8d75-b210cb71c40c")
 		(property "Reference" "R7"
-			(at 277.114 131.572 90)
+			(at 277.114 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8526,8 +9417,8 @@
 				)
 			)
 		)
-		(property "Value" "2.5m"
-			(at 277.114 133.096 90)
+		(property "Value" "2m"
+			(at 277.114 132.334 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8536,7 +9427,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+		(property "Footprint" "SMV_Passives:Bourns_CSS2H-2512"
 			(at 276.86 131.572 90)
 			(hide yes)
 			(show_name no)
@@ -8547,7 +9438,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9077/HoLRSC2512.pdf"
+		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/CSS2H-2512.pdf"
 			(at 276.86 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -8558,7 +9449,18 @@
 				)
 			)
 		)
-		(property "Description" "HoLRSC2512-3W-2.5mR-1%-K"
+		(property "Description" "CSS2H-2512K-2L00F - Bourns 2512 metal element shunt, 2mOhm 1%, 5W"
+			(at 276.86 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CSS2H-2512K-2L00F"
 			(at 276.86 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -8579,6 +9481,85 @@
 			(project "SMV_Buck_Boost_2027"
 				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 128.27 118.11 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2fe672cd-3725-4400-8488-a00a70962b86")
+		(property "Reference" "R18"
+			(at 128.27 113.538 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 128.27 115.824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 116.332 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 128.27 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0d63af71-2ce8-464a-a7da-1af6fbb3df13")
+		)
+		(pin "2"
+			(uuid "9efb4645-80e8-48b2-8df4-b7dc628e89f8")
+		)
+		(instances
+			(project "SMV_Buck_Boost_2027"
+				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -9219,7 +10200,7 @@
 	)
 	(symbol
 		(lib_id "SMV_Custom:KCM55WR72A226MH01L")
-		(at 233.68 142.24 90)
+		(at 337.82 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9229,7 +10210,7 @@
 		(dnp no)
 		(uuid "49851b4d-a33c-4ecb-8b6e-2ee0239b9c2e")
 		(property "Reference" "C27"
-			(at 234.442 143.002 90)
+			(at 338.328 129.032 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9240,7 +10221,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 234.188 145.034 90)
+			(at 338.836 131.318 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9251,7 +10232,7 @@
 			)
 		)
 		(property "Footprint" "SMV_Passives:CAPC6153X670N"
-			(at 233.68 142.24 0)
+			(at 337.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9263,7 +10244,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 233.68 142.24 0)
+			(at 337.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9275,7 +10256,7 @@
 			)
 		)
 		(property "Description" "SMD Capacitor X7R(EIA) with Capacitance: 22uF Tol. 20%. Rated Voltage: 100Vdc"
-			(at 233.68 142.24 0)
+			(at 337.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9287,7 +10268,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 233.68 142.24 0)
+			(at 337.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9299,7 +10280,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 233.68 142.24 0)
+			(at 337.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9311,7 +10292,7 @@
 			)
 		)
 		(property "MPN" "KCM55WR72A226MH01L"
-			(at 233.68 142.24 0)
+			(at 337.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9323,7 +10304,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/KCM55WR72A226MH01L/Murata/view-part/"
-			(at 233.68 142.24 0)
+			(at 337.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9703,7 +10684,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
+		(lib_id "SMV_Custom:IND_4u5_CPEX2626S-4R5MC")
 		(at 298.45 133.35 90)
 		(unit 1)
 		(body_style 1)
@@ -9723,7 +10704,7 @@
 				)
 			)
 		)
-		(property "Value" "7.2uH"
+		(property "Value" "4.5uH"
 			(at 298.45 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9733,7 +10714,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SMV_Passives:CODACA_CPEX2626S-7R2MC"
+		(property "Footprint" "SMV_Passives:CODACA_CPEX2626S-4R5MC"
 			(at 298.45 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9744,7 +10725,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.codaca.com/Private/pdf/CPEX2626S.pdf"
 			(at 298.45 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9755,7 +10736,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "CODACA CPEX2626S-4R5MC power inductor, 4.5uH, 56A Irms, 100A Isat"
 			(at 298.45 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9860,7 +10841,7 @@
 	)
 	(symbol
 		(lib_id "SMV_Custom:KCM55WR72A226MH01L")
-		(at 238.76 142.24 90)
+		(at 342.9 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9870,7 +10851,7 @@
 		(dnp no)
 		(uuid "598214e7-d81a-4446-9c55-506ccad6b640")
 		(property "Reference" "C26"
-			(at 239.522 143.002 90)
+			(at 343.916 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9881,7 +10862,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 239.268 145.034 90)
+			(at 344.424 131.318 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9892,7 +10873,7 @@
 			)
 		)
 		(property "Footprint" "SMV_Passives:CAPC6153X670N"
-			(at 238.76 142.24 0)
+			(at 342.9 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9904,7 +10885,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 238.76 142.24 0)
+			(at 342.9 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9916,7 +10897,7 @@
 			)
 		)
 		(property "Description" "SMD Capacitor X7R(EIA) with Capacitance: 22uF Tol. 20%. Rated Voltage: 100Vdc"
-			(at 238.76 142.24 0)
+			(at 342.9 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9928,7 +10909,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 238.76 142.24 0)
+			(at 342.9 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9940,7 +10921,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 238.76 142.24 0)
+			(at 342.9 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9952,7 +10933,7 @@
 			)
 		)
 		(property "MPN" "KCM55WR72A226MH01L"
-			(at 238.76 142.24 0)
+			(at 342.9 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9964,7 +10945,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/KCM55WR72A226MH01L/Murata/view-part/"
-			(at 238.76 142.24 0)
+			(at 342.9 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10232,7 +11213,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "SMV_Custom:RES_10_CRCW080510R0FKEA")
 		(at 287.02 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -10265,7 +11246,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SMV_Passives:RESC2012X50N"
 			(at 285.242 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -10276,7 +11257,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 287.02 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10287,7 +11268,18 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "CRCW080510R0FKEA - Vishay Dale CRCW0805, 10 Ohm 1%, 0.125W"
+			(at 287.02 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW080510R0FKEA"
 			(at 287.02 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10393,7 +11385,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "SMV_Custom:CAP_150p_C0805C151J5GACAUTO")
 		(at 276.86 118.11 90)
 		(unit 1)
 		(body_style 1)
@@ -10424,7 +11416,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SMV_Passives:CAPC220145_88N_KEM"
 			(at 280.67 117.1448 0)
 			(hide yes)
 			(show_name no)
@@ -10435,7 +11427,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://search.kemet.com/download/specsheet/C0805C151J5GACAUTO"
 			(at 276.86 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10446,7 +11438,18 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "C0805C151J5GACAUTO - KEMET 0805 C0G, 150pF 5% 50V"
+			(at 276.86 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C151J5GACAUTO"
 			(at 276.86 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10880,7 +11883,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "XT90PW-M:AMASS_XT90PW-M"
+		(property "Footprint" "SMV_Connectors:AMASS_XT90PW-M"
 			(at 382.27 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -11564,7 +12567,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 125.73 110.49 90)
+		(at 87.63 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11574,7 +12577,7 @@
 		(dnp no)
 		(uuid "a6dc0d06-745a-494e-a448-c307557790f0")
 		(property "Reference" "R1"
-			(at 125.984 106.68 90)
+			(at 87.884 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11584,7 +12587,7 @@
 			)
 		)
 		(property "Value" "66.5k"
-			(at 125.73 108.458 90)
+			(at 87.63 108.458 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11594,7 +12597,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 112.268 90)
+			(at 87.63 112.268 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11605,7 +12608,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 110.49 0)
+			(at 87.63 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11616,7 +12619,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 125.73 110.49 0)
+			(at 87.63 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11722,7 +12725,7 @@
 	)
 	(symbol
 		(lib_id "SMV_Custom:KCM55WR72A226MH01L")
-		(at 223.52 142.24 90)
+		(at 327.66 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11732,7 +12735,7 @@
 		(dnp no)
 		(uuid "a9dc0c4a-4db8-40ba-b273-37f6a12fdf06")
 		(property "Reference" "C29"
-			(at 224.282 143.002 90)
+			(at 328.676 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11743,7 +12746,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 224.028 145.034 90)
+			(at 328.93 131.318 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11754,7 +12757,7 @@
 			)
 		)
 		(property "Footprint" "SMV_Passives:CAPC6153X670N"
-			(at 223.52 142.24 0)
+			(at 327.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11766,7 +12769,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 223.52 142.24 0)
+			(at 327.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11778,7 +12781,7 @@
 			)
 		)
 		(property "Description" "SMD Capacitor X7R(EIA) with Capacitance: 22uF Tol. 20%. Rated Voltage: 100Vdc"
-			(at 223.52 142.24 0)
+			(at 327.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11790,7 +12793,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 223.52 142.24 0)
+			(at 327.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11802,7 +12805,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 223.52 142.24 0)
+			(at 327.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11814,7 +12817,7 @@
 			)
 		)
 		(property "MPN" "KCM55WR72A226MH01L"
-			(at 223.52 142.24 0)
+			(at 327.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11826,7 +12829,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/KCM55WR72A226MH01L/Murata/view-part/"
-			(at 223.52 142.24 0)
+			(at 327.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12026,85 +13029,6 @@
 			(project "SMV_Buck_Boost_2027"
 				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
 					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 143.51 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b49835e7-659b-4402-a1cb-c1776801a968")
-		(property "Reference" "#PWR06"
-			(at 143.51 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 146.05 119.3799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 143.51 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "02a16f9d-a7e9-4cd9-93d0-2f2415aea184")
-		)
-		(instances
-			(project "SMV_Buck_Boost_2027"
-				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
-					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -12391,7 +13315,7 @@
 	)
 	(symbol
 		(lib_id "SMV_Custom:KCM55WR72A226MH01L")
-		(at 336.55 125.73 90)
+		(at 358.14 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12401,7 +13325,7 @@
 		(dnp no)
 		(uuid "c0a3d26f-096c-4ba5-9162-b5911dfe15d9")
 		(property "Reference" "C32"
-			(at 337.058 128.778 90)
+			(at 358.648 128.778 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12412,7 +13336,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 337.058 131.064 90)
+			(at 358.648 131.064 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12423,7 +13347,7 @@
 			)
 		)
 		(property "Footprint" "SMV_Passives:CAPC6153X670N"
-			(at 336.55 125.73 0)
+			(at 358.14 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12435,7 +13359,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 336.55 125.73 0)
+			(at 358.14 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12447,7 +13371,7 @@
 			)
 		)
 		(property "Description" "SMD Capacitor X7R(EIA) with Capacitance: 22uF Tol. 20%. Rated Voltage: 100Vdc"
-			(at 336.55 125.73 0)
+			(at 358.14 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12459,7 +13383,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 336.55 125.73 0)
+			(at 358.14 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12471,7 +13395,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 336.55 125.73 0)
+			(at 358.14 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12483,7 +13407,7 @@
 			)
 		)
 		(property "MPN" "KCM55WR72A226MH01L"
-			(at 336.55 125.73 0)
+			(at 358.14 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12495,7 +13419,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/KCM55WR72A226MH01L/Murata/view-part/"
-			(at 336.55 125.73 0)
+			(at 358.14 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13498,7 +14422,7 @@
 	)
 	(symbol
 		(lib_id "SMV_Custom:KCM55WR72A226MH01L")
-		(at 331.47 125.73 90)
+		(at 353.06 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13508,7 +14432,7 @@
 		(dnp no)
 		(uuid "eac1f309-320d-4739-b38f-2035887d3141")
 		(property "Reference" "C31"
-			(at 332.232 128.778 90)
+			(at 353.822 128.778 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13519,7 +14443,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 332.486 131.064 90)
+			(at 354.076 131.064 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13530,7 +14454,7 @@
 			)
 		)
 		(property "Footprint" "SMV_Passives:CAPC6153X670N"
-			(at 331.47 125.73 0)
+			(at 353.06 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13542,7 +14466,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 331.47 125.73 0)
+			(at 353.06 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13554,7 +14478,7 @@
 			)
 		)
 		(property "Description" "SMD Capacitor X7R(EIA) with Capacitance: 22uF Tol. 20%. Rated Voltage: 100Vdc"
-			(at 331.47 125.73 0)
+			(at 353.06 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13566,7 +14490,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/KCM55WR72A226MH01L_Murata.pdf"
-			(at 331.47 125.73 0)
+			(at 353.06 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13578,7 +14502,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 331.47 125.73 0)
+			(at 353.06 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13590,7 +14514,7 @@
 			)
 		)
 		(property "MPN" "KCM55WR72A226MH01L"
-			(at 331.47 125.73 0)
+			(at 353.06 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13602,7 +14526,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/KCM55WR72A226MH01L/Murata/view-part/"
-			(at 331.47 125.73 0)
+			(at 353.06 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13794,7 +14718,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "XT90PW-M:AMASS_XT90PW-M"
+		(property "Footprint" "SMV_Connectors:AMASS_XT90PW-M"
 			(at 39.37 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -13971,6 +14895,87 @@
 			(project "SMV_Buck_Boost_2027"
 				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 134.62 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "ee048608-64f0-490f-b95e-338515d973fe")
+		(property "Reference" "R17"
+			(at 128.524 121.158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0"
+			(at 131.318 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.842 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 134.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea3cac82-88be-4eaa-b947-1e04ed24dbd8")
+		)
+		(pin "2"
+			(uuid "17199a1a-5466-444b-a36f-c0795e90358e")
+		)
+		(instances
+			(project "SMV_Buck_Boost_2027"
+				(path "/b76344f7-badd-430c-a177-93603a82f2ae"
+					(reference "R17")
 					(unit 1)
 				)
 			)
